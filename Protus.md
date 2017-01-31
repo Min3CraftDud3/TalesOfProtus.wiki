@@ -1,0 +1,2 @@
+# Protus
+Protus is the protagonist in Tales of Protus. A young boy living in the realm of *Realm* sets off on a journey to rescue his sister Mala after she was taken by *Antagonist Name Here(ANH)*. *ANH* believes Mala has a special mineral within her blood that can grant him immortality.
