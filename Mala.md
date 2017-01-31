@@ -1,0 +1,2 @@
+# Mala
+Sister to Protus, Mala has been kidnapped by *ANH* because he believes that Mala's blood contains a special mineral that has the power to grant immortality. Mala was captured in her sleep and taken into the mountains by *ANH*.
