@@ -1,0 +1,1 @@
+Project worked on and maintained by the devs at SinfulPixel.com
